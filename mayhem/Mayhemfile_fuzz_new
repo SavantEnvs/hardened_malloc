@@ -1,0 +1,9 @@
+project: savantenvs/hardened_malloc
+target: fuzz_new
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_new/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_new
+    libfuzzer: true
+    timeout: 10
